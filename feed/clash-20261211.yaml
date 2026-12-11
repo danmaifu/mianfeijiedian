@@ -17,264 +17,12 @@ dns:
     - 'tls://dns.google:853'
 proxies:
   -
-    name: '🇳🇱NL_1|249KB/s [067369cc7995]'
-    cipher: chacha20-ietf-poly1305
-    password: oZIoA69Q8yhcQV8ka3Pa3A
-    port: 8080
-    server: 82.38.31.35
-    type: ss
-    udp: true
-  -
-    name: '❓Other_1|185KB/s|A004-260618 [19fba271d84f]'
-    cipher: aes-256-cfb
-    password: 9eeJ2fwnZA5Fxgz8
-    port: 9028
-    server: 213.183.63.60
-    sub_tag: A004-260618
-    type: ss
-    udp: true
-  -
-    name: '🇳🇱NL_6|740KB/s|K001-260618 [1a33049d81fc]'
-    password: None
-    port: 9002
-    server: 84.17.47.149
-    skip-cert-verify: true
-    sub_tag: K001-260618
-    tls: true
-    type: http
-    username: ''
-    udp: true
-  -
-    name: '🇺🇸US_3|171KB/s|A004-260618 [1f9abfc27052]'
-    alterId: 0
-    cipher: auto
-    network: tcp
-    port: 1270
-    server: 38.107.226.5
-    skip-cert-verify: false
-    sub_tag: A004-260618
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-    packet-encoding: xudp
-    servername: xmfhlpy.com
-  -
-    name: '❓Other_2|188KB/s|K001-260618 [27d93ee24a58]'
-    alterId: '0'
-    cipher: auto
-    network: tcp
-    port: 1270
-    server: 193.108.119.87
-    skip-cert-verify: false
-    sub_tag: K001-260618
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-    packet-encoding: xudp
-    servername: xmfhlpy.com
-  -
-    name: '🇳🇱NL_2|203KB/s|B007-260618 [2fdffbe641e3]'
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-    port: 8080
-    server: 193.29.139.198
-    sub_tag: B007-260618
-    type: ss
-    udp: true
-  -
-    name: '🇺🇸US_5|371KB/s|C001-260618 [397875ef0387]'
-    alpn:
-      - ''
-    alterId: '0'
-    cipher: auto
-    http-opts:
-      headers:
-        Host:
-          - down-cdn.dingtalk.com
-      path:
-        - /x
-    network: http
-    port: 23567
-    server: 172.245.106.236
-    skip-cert-verify: false
-    sub_tag: C001-260618
-    tls: false
-    type: vmess
-    udp: true
-    uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-    xudp: true
-    packet-encoding: xudp
-  -
-    name: '🇪🇸ES_1|199KB/s|M001-260618 [45222b7d9369]'
-    cipher: aes-256-cfb
-    password: M3t2ZEQcMGRWBjRa
-    port: 9011
-    server: 5.188.181.201
-    sub_tag: M001-260618
-    type: ss
-    udp: true
-  -
-    name: '❓Other_4|201KB/s|B007-260618 [47906ab7b0db]'
-    cipher: aes-256-cfb
-    password: mwgRg9hRq3b4Qnwb
-    port: 9068
-    server: 195.238.126.20
-    sub_tag: B007-260618
-    type: ss
-    udp: true
-  -
-    name: '🇷🇴RO_2|652KB/s|P002-260618 [4a642eb93bc8]'
-    password: None
-    port: 9002
-    server: 193.176.84.19
-    skip-cert-verify: true
-    sub_tag: P002-260618
-    tls: true
-    type: http
-    udp: true
-  -
-    name: '🇬🇧GB_1|175KB/s|M003-260806 [697b143c2752]'
-    cipher: rc4-md5
-    password: 14fFPrbezE3HDZzsMOr6
-    port: 8080
-    server: 146.70.46.214
-    sub_tag: M003-260806
-    type: ss
-    udp: true
-  -
-    name: '🇱🇹LT_1|622KB/s|C002-260622 [903b7eca0f0e]'
-    cipher: aes-256-cfb
-    password: qYEN5HX4JKeVCdEC
-    port: 9039
-    server: 195.238.126.84
-    sub_tag: C002-260622
-    type: ss
-    udp: true
-  -
-    name: '🇺🇸US_1|269KB/s|A004-260618 [920011e739f6]'
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 193.151.163.18
-    sub_tag: A004-260618
-    type: ss
-    udp: true
-  -
-    name: '❓Other_5|208KB/s|M003-260806 [94578ee720eb]'
-    client-fingerprint: chrome
-    network: ws
-    port: 443
-    server: 172.64.150.248
-    sub_tag: M003-260806
-    tls: true
-    type: vless
-    udp: true
-    uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-    ws-opts:
-      headers:
-        Host: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
-        User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.117 Safari/537.36'
-      path: /fp=chrome
-    xudp: true
-    packet-encoding: xudp
-    servername: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
-  -
-    name: '🇪🇸ES_2|264KB/s|B007-260618 [988c0c872127]'
-    cipher: aes-256-cfb
-    password: XPtzA9sCug3SPR4c
-    port: 9025
-    server: 5.188.181.201
-    sub_tag: B007-260618
-    type: ss
-    udp: true
-  -
-    name: '🇷🇴RO_1|205KB/s|R002-260618 [a322bc46b8c1]'
-    port: 9002
-    server: 193.176.84.22
-    skip-cert-verify: true
-    sub_tag: R002-260618
-    tls: true
-    type: http
-    udp: true
-  -
-    name: '🇳🇱NL_5|137KB/s|B007-260618 [aed67274f32d]'
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-    port: 8080
-    server: 82.38.31.220
-    sub_tag: B007-260618
-    type: ss
-    udp: true
-  -
-    name: '❓Other_3|204KB/s|R002-260618 [b8e109e02989]'
-    port: 9002
-    server: 193.176.84.16
-    skip-cert-verify: true
-    sni: www.bing.com
-    sub_tag: R002-260618
-    tls: true
-    type: http
-    udp: true
-  -
-    name: '🇩🇪DE_1|222KB/s|R002-260618 [b94e7870a5f6]'
-    password: 'null'
-    port: 9002
-    server: 158.173.154.4
-    skip-cert-verify: true
-    sni: 158.173.154.4
-    sub_tag: R002-260618
-    tls: true
-    type: http
-    username: 'null'
-    udp: true
-  -
-    name: '🇷🇴RO_3|477KB/s|R002-260618 [baf2f18ca1c2]'
-    port: 9002
-    server: 193.176.84.32
-    skip-cert-verify: true
-    sni: www.bing.com
-    sub_tag: R002-260618
-    tls: true
-    type: http
-    udp: true
-  -
-    name: '🇫🇷FR_1|215KB/s|R002-260618 [be42dcdcad27]'
-    port: 443
-    server: 84.235.228.156
-    skip-cert-verify: true
-    sub_tag: R002-260618
-    tls: true
-    type: http
-    udp: true
-  -
-    name: '🇳🇱NL_7|183KB/s|M003-260806 [c08341bdb3e9]'
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-    port: 8080
-    server: leviko-nl9195.shopingggg.ir
-    sub_tag: M003-260806
-    type: ss
-    udp: true
-  -
-    name: '🇮🇹IT_2|312KB/s|M003-260806 [c2847d2f2eac]'
-    cipher: aes-256-cfb
-    password: 9XwYyZsK8SNzQDtY
-    port: 9059
-    server: 91.201.65.122
-    sub_tag: M003-260806
-    type: ss
-    udp: true
-  -
-    name: '🇺🇸US_2|305KB/s|A004-260618 [c3e9443dfc0d]'
+    name: '🇺🇸US_10|208KB/s|A004-260618 [003fe724f35e]'
     alterId: 0
     cipher: auto
     network: raw
     port: 1270
-    server: 167.88.63.99
+    server: 38.91.107.188
     skip-cert-verify: false
     sub_tag: A004-260618
     tls: true
@@ -285,31 +33,69 @@ proxies:
     packet-encoding: xudp
     servername: xmfhlpy.com
   -
-    name: '🇩🇪DE_5|170KB/s|P002-260618 [d37bcfc01023]'
-    port: 49313
-    server: 159.195.207.238
-    sub_tag: P002-260618
-    tls: false
-    type: vless
-    uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-    udp: true
-    network: tcp
-  -
-    name: '🇨🇦CA_1|194KB/s|B004-260618 [dd9116329f25]'
+    name: '🇨🇦CA_1|200KB/s|B007-260618 [00ab7b01c1d4]'
     cipher: aes-256-gcm
-    password: itzvpn@321
-    port: 8388
-    server: 192.99.151.230
-    sub_tag: B004-260618
+    password: cdBIDV42DCwnfIN
+    port: 8118
+    server: 51.79.85.185
+    sub_tag: B007-260618
     type: ss
     udp: true
   -
-    name: '🇺🇸US_4|173KB/s|A004-260618 [ddeaecd61e5b]'
+    name: '🇬🇧GB_3|338KB/s|P002-260618 [07696f627098]'
+    password: None
+    port: 443
+    server: 212.102.63.31
+    skip-cert-verify: true
+    sub_tag: P002-260618
+    tls: true
+    type: http
+    udp: true
+  -
+    name: '🇬🇧GB_5|177KB/s|A001-260618 [131a82350708]'
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 198.244.201.129
+    sub_tag: A001-260618
+    type: ss
+    udp: true
+  -
+    name: '❓Other_1|224KB/s|A003-260618 [14d994c4b1df]'
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    port: 8080
+    server: 82.38.31.47
+    sub_tag: A003-260618
+    type: ss
+    udp: true
+  -
+    name: '🇷🇴RO_5|236KB/s|R002-260618 [16766d4073c8]'
+    port: 9002
+    server: 193.176.84.26
+    skip-cert-verify: true
+    sni: www.bing.com
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+  -
+    name: '🇷🇴RO_1|219KB/s|R002-260618 [16b7d44488cc]'
+    port: 9002
+    server: 193.176.84.31
+    skip-cert-verify: true
+    sni: www.bing.com
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+  -
+    name: '🇺🇸US_8|204KB/s|A004-260618 [1e187642b8a8]'
     alterId: 0
     cipher: auto
-    network: tcp
+    network: raw
     port: 18000
-    server: 38.91.107.49
+    server: 169.197.142.22
     skip-cert-verify: false
     sub_tag: A004-260618
     tls: false
@@ -318,49 +104,445 @@ proxies:
     uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
     xudp: true
     packet-encoding: xudp
-    servername: '/?telegram---planb_net---planb_net---planb_net---planb_net'
   -
-    name: '🇫🇷FR_2|209KB/s|R002-260618 [df3cefb034a8]'
-    port: 443
-    server: 103.82.101.44
+    name: '🇳🇱NL_18|260KB/s|B007-260618 [1e889a2f1dd7]'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.189
+    sub_tag: B007-260618
+    type: ss
+    udp: true
+  -
+    name: '🇬🇧GB_2|265KB/s|B007-260618 [2d029e8c2752]'
+    alterId: 0
+    cipher: auto
+    client-fingerprint: chrome
+    network: tcp
+    port: 1270
+    server: 149.7.16.228
+    sub_tag: B007-260618
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    xudp: true
+    packet-encoding: xudp
+    servername: xmfhlpy.com
+  -
+    name: '🇱🇹LT_3|207KB/s|M003-260806 [321b44bda66c]'
+    cipher: aes-256-cfb
+    password: 37Z4TFCYhfxcpc9Q
+    port: 9086
+    server: 195.238.126.20
+    sub_tag: M003-260806
+    type: ss
+    udp: true
+  -
+    name: '🇷🇴RO_2|240KB/s [35f7c2fa6776]'
+    port: 9002
+    server: 193.176.84.17
     skip-cert-verify: true
-    sni: f3a61d8406d537345747f99f8a281007-3f754ed5da1bba09.apache-iv.com
+    sni: www.bing.com
+    tls: true
+    type: http
+    udp: true
+  -
+    name: '🇳🇱NL_6|196KB/s|B007-260618 [38a58eed92c3]'
+    cipher: chacha20-ietf-poly1305
+    password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
+    port: 1080
+    server: 213.176.16.147
+    sub_tag: B007-260618
+    type: ss
+    udp: true
+  -
+    name: '🇳🇱NL_11|137KB/s|P002-260618 [3f76c0832d7c]'
+    port: 443
+    server: 149.36.51.129
+    skip-cert-verify: true
+    sub_tag: P002-260618
+    tls: true
+    type: http
+    udp: true
+  -
+    name: '🇺🇸US_3|340KB/s|B007-260618 [3fe4e373545c]'
+    cipher: aes-128-gcm
+    password: shadowsocks
+    port: 443
+    server: 173.244.56.6
+    sub_tag: B007-260618
+    type: ss
+    udp: true
+  -
+    name: '🇪🇸ES_1|252KB/s|M001-260618 [45222b7d9369]'
+    cipher: aes-256-cfb
+    password: M3t2ZEQcMGRWBjRa
+    port: 9011
+    server: 5.188.181.201
+    sub_tag: M001-260618
+    type: ss
+    udp: true
+  -
+    name: '❓Other_2|280KB/s|B007-260618 [457ea0d80507]'
+    alterId: 0
+    cipher: auto
+    client-fingerprint: chrome
+    network: tcp
+    port: 1270
+    server: 172.111.36.123
+    sub_tag: B007-260618
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    xudp: true
+    packet-encoding: xudp
+    servername: xmfhlpy.com
+  -
+    name: '🇳🇱NL_12|268KB/s|A001-260618 [4c845a2985bd]'
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 151.241.19.29
+    sub_tag: A001-260618
+    type: ss
+    udp: true
+  -
+    name: '🇳🇱NL_7|187KB/s|A004-260618 [55142f6dc811]'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.206
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+  -
+    name: '🇬🇧GB_4|408KB/s|P002-260618 [5c0fda0cf0c0]'
+    port: 4443
+    server: 57.129.131.200
+    sub_tag: P002-260618
+    tls: false
+    type: vless
+    uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+    udp: true
+    network: tcp
+  -
+    name: '🇬🇧GB_1|217KB/s|A004-260618 [65ca694663d7]'
+    cipher: rc4-md5
+    password: 14fFPrbezE3HDZzsMOr6
+    port: 8080
+    server: 98.98.207.163
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+  -
+    name: '🇳🇱NL_13|206KB/s|A001-260618 [6fec1090c91a]'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.216
+    sub_tag: A001-260618
+    type: ss
+    udp: true
+  -
+    name: '🇪🇸ES_2|197KB/s|M001-260618 [7535dd6e5863]'
+    cipher: aes-256-cfb
+    password: GA9KzeEgvfxNrgmM
+    port: 9019
+    server: 5.188.181.201
+    sub_tag: M001-260618
+    type: ss
+    udp: true
+  -
+    name: '🇷🇴RO_6|333KB/s|R002-260618 [7f81a7b258e8]'
+    port: 9002
+    server: 193.176.84.39
+    skip-cert-verify: true
     sub_tag: R002-260618
     tls: true
     type: http
     udp: true
   -
-    name: '🇳🇱NL_3|528KB/s|M003-260806 [dfc704c6bd97]'
-    cipher: chacha20-ietf-poly1305
-    password: 6daLqV3AjUb3
+    name: '🇳🇱NL_2|175KB/s|R002-260618 [8befcd8cfe66]'
     port: 443
-    server: 108.181.124.226
+    server: 185.246.153.42
+    skip-cert-verify: true
+    sni: 482c8436a1f7c908b48a1757abb5dd79-3791fb4df2db250b.apache-iv.com
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+  -
+    name: '🇱🇹LT_2|237KB/s|C002-260622 [903b7eca0f0e]'
+    cipher: aes-256-cfb
+    password: qYEN5HX4JKeVCdEC
+    port: 9039
+    server: 195.238.126.84
+    sub_tag: C002-260622
+    type: ss
+    udp: true
+  -
+    name: '🇳🇱NL_5|214KB/s|A003-260618 [911dbbbd2546]'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.181
+    sub_tag: A003-260618
+    type: ss
+    udp: true
+  -
+    name: '🇺🇸US_6|333KB/s|A004-260618 [920011e739f6]'
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 193.151.163.18
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+  -
+    name: '❓Other_3|164KB/s|R002-260618 [920854892a75]'
+    port: 9002
+    server: 84.17.47.150
+    skip-cert-verify: true
+    sni: 84.17.47.150
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+  -
+    name: '❓Other_7|178KB/s|B007-260618 [958e37083b9a]'
+    client-fingerprint: chrome
+    encryption: none
+    network: ws
+    port: 443
+    server: baza221.wba-pn.ru
+    sub_tag: B007-260618
+    tls: true
+    type: vless
+    udp: true
+    uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/54.0.2840.99 Safari/537.36'
+      path: /
+    xudp: true
+    packet-encoding: xudp
+    servername: baza221.wba-pn.ru
+  -
+    name: '🇳🇱NL_9|349KB/s|F003-260618 [9c46564b9db2]'
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    port: 443
+    server: leviko-nl2957.shopingggg.ir
+    sub_tag: F003-260618
+    type: ss
+    udp: true
+  -
+    name: '🇷🇴RO_4|367KB/s|K001-260618 [9d68b1b368ba]'
+    password: ''
+    port: 9002
+    server: 193.176.84.40
+    skip-cert-verify: true
+    sub_tag: K001-260618
+    tls: true
+    type: http
+    username: ''
+    udp: true
+  -
+    name: '🇸🇬SG_1|306KB/s|A004-260618 [9dd45947ba16]'
+    alterId: 0
+    cipher: auto
+    network: tcp
+    port: 18000
+    server: 149.88.23.207
+    skip-cert-verify: false
+    sub_tag: A004-260618
+    tls: false
+    type: vmess
+    udp: true
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    xudp: true
+    packet-encoding: xudp
+    servername: ww11.levikogjgfdd.ir
+  -
+    name: '🇺🇸US_1|246KB/s [b3491eae71bd]'
+    cipher: rc4-md5
+    password: 14fFPrbezE3HDZzsMOr6
+    port: 8080
+    server: 138.199.42.68
+    type: ss
+    udp: true
+  -
+    name: '🇳🇱NL_16|178KB/s|B007-260618 [bad5d6b0dd27]'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.179
+    sub_tag: B007-260618
+    type: ss
+    udp: true
+  -
+    name: '🇳🇱NL_4|361KB/s|C002-260622 [bd938769ebfd]'
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    port: 8080
+    server: 82.38.31.156
+    sub_tag: C002-260622
+    type: ss
+    udp: true
+  -
+    name: '🇳🇱NL_19|315KB/s|B007-260618 [c6373ce9393c]'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.193
+    sub_tag: B007-260618
+    type: ss
+    udp: true
+  -
+    name: '🇳🇱NL_22|134KB/s|M003-260806 [c6f86747176d]'
+    cipher: chacha20-ietf-poly1305
+    password: Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c
+    port: 40643
+    server: 216.172.144.199
     sub_tag: M003-260806
     type: ss
     udp: true
   -
-    name: '🇫🇷FR_3|364KB/s|B004-260618 [dfe60763bd4e]'
-    network: ws
-    port: 80
-    server: www.hcaptcha.com
-    sub_tag: B004-260618
-    type: vless
+    name: '🇺🇸US_4|171KB/s|M003-260806 [c778053e3664]'
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 38.64.138.135
+    sub_tag: M003-260806
+    type: ss
     udp: true
-    uuid: d2a90ced-5cca-485a-8d25-f3ae38049151
-    ws-opts:
-      headers:
-        Host: worker3.xoxid22463.workers.dev
-        User-Agent: 'Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36'
-      path: /PRqCczzbfWhvkKK6
-    xudp: true
-    packet-encoding: xudp
   -
-    name: '🇮🇹IT_1|291KB/s|A001-260618 [e4809b1905e0]'
+    name: '🇳🇱NL_10|172KB/s|A004-260618 [c9b3b407a3d5]'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.200
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+  -
+    name: '🇳🇱NL_1|807KB/s|B007-260618 [ce79f61b5c4b]'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.201
+    sub_tag: B007-260618
+    type: ss
+    udp: true
+  -
+    name: '🇷🇴RO_3|251KB/s|Z001-260618 [d241efdf9146]'
+    port: 9002
+    server: 193.176.84.21
+    skip-cert-verify: true
+    sub_tag: Z001-260618
+    tls: true
+    type: http
+    udp: true
+  -
+    name: '🇳🇱NL_15|527KB/s|B004-260618 [d54852aebd1c]'
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    port: 8080
+    server: 82.38.31.157
+    sub_tag: B004-260618
+    type: ss
+    udp: true
+  -
+    name: '🇳🇱NL_21|154KB/s|K001-260618 [e33fb6223bc5]'
+    password: e4b72b531a2d10900519
+    port: 443
+    server: 82.196.9.7
+    skip-cert-verify: true
+    sub_tag: K001-260618
+    tls: true
+    type: http
+    username: testuser1
+    udp: true
+  -
+    name: '🇮🇹IT_1|298KB/s|A001-260618 [e4809b1905e0]'
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 202.50.253.36
     sub_tag: A001-260618
+    type: ss
+    udp: true
+  -
+    name: '🇺🇸US_9|309KB/s|A004-260618 [e5619ddf3e9b]'
+    alterId: 0
+    cipher: auto
+    network: tcp
+    port: 1270
+    server: 38.22.17.64
+    skip-cert-verify: false
+    sub_tag: A004-260618
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    xudp: true
+    packet-encoding: xudp
+    servername: xmfhlpy.com
+  -
+    name: '🇦🇹AT_1|265KB/s|A004-260618 [e5d232a376a3]'
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: leviko-at4270.shopingggg.ir
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+  -
+    name: '🇳🇱NL_17|238KB/s|B007-260618 [e7e321c9559a]'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.185
+    sub_tag: B007-260618
+    type: ss
+    udp: true
+  -
+    name: '🇱🇹LT_1|320KB/s|A004-260618 [e834c087b435]'
+    cipher: aes-256-cfb
+    password: Lp27rqyJq72bZsqX
+    port: 9045
+    server: 195.238.126.20
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+  -
+    name: '🇳🇱NL_8|171KB/s|A003-260618 [eb105df8a38d]'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.203
+    sub_tag: A003-260618
+    type: ss
+    udp: true
+  -
+    name: '🇸🇪SE_1|210KB/s|M003-260806 [ed43c082a1d4]'
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 138.199.55.243
+    sub_tag: M003-260806
+    type: ss
+    udp: true
+  -
+    name: '🇺🇸US_2|235KB/s|M003-260806 [f6d8f9688b2e]'
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 172.111.38.72
+    sub_tag: M003-260806
     type: ss
     udp: true
 proxy-groups:
@@ -370,37 +552,58 @@ proxy-groups:
     proxies:
       - '♻️ 自动选择'
       - DIRECT
-      - '🇳🇱NL_1|249KB/s [067369cc7995]'
-      - '❓Other_1|185KB/s|A004-260618 [19fba271d84f]'
-      - '🇳🇱NL_6|740KB/s|K001-260618 [1a33049d81fc]'
-      - '🇺🇸US_3|171KB/s|A004-260618 [1f9abfc27052]'
-      - '❓Other_2|188KB/s|K001-260618 [27d93ee24a58]'
-      - '🇳🇱NL_2|203KB/s|B007-260618 [2fdffbe641e3]'
-      - '🇺🇸US_5|371KB/s|C001-260618 [397875ef0387]'
-      - '🇪🇸ES_1|199KB/s|M001-260618 [45222b7d9369]'
-      - '❓Other_4|201KB/s|B007-260618 [47906ab7b0db]'
-      - '🇷🇴RO_2|652KB/s|P002-260618 [4a642eb93bc8]'
-      - '🇬🇧GB_1|175KB/s|M003-260806 [697b143c2752]'
-      - '🇱🇹LT_1|622KB/s|C002-260622 [903b7eca0f0e]'
-      - '🇺🇸US_1|269KB/s|A004-260618 [920011e739f6]'
-      - '❓Other_5|208KB/s|M003-260806 [94578ee720eb]'
-      - '🇪🇸ES_2|264KB/s|B007-260618 [988c0c872127]'
-      - '🇷🇴RO_1|205KB/s|R002-260618 [a322bc46b8c1]'
-      - '🇳🇱NL_5|137KB/s|B007-260618 [aed67274f32d]'
-      - '❓Other_3|204KB/s|R002-260618 [b8e109e02989]'
-      - '🇩🇪DE_1|222KB/s|R002-260618 [b94e7870a5f6]'
-      - '🇷🇴RO_3|477KB/s|R002-260618 [baf2f18ca1c2]'
-      - '🇫🇷FR_1|215KB/s|R002-260618 [be42dcdcad27]'
-      - '🇳🇱NL_7|183KB/s|M003-260806 [c08341bdb3e9]'
-      - '🇮🇹IT_2|312KB/s|M003-260806 [c2847d2f2eac]'
-      - '🇺🇸US_2|305KB/s|A004-260618 [c3e9443dfc0d]'
-      - '🇩🇪DE_5|170KB/s|P002-260618 [d37bcfc01023]'
-      - '🇨🇦CA_1|194KB/s|B004-260618 [dd9116329f25]'
-      - '🇺🇸US_4|173KB/s|A004-260618 [ddeaecd61e5b]'
-      - '🇫🇷FR_2|209KB/s|R002-260618 [df3cefb034a8]'
-      - '🇳🇱NL_3|528KB/s|M003-260806 [dfc704c6bd97]'
-      - '🇫🇷FR_3|364KB/s|B004-260618 [dfe60763bd4e]'
-      - '🇮🇹IT_1|291KB/s|A001-260618 [e4809b1905e0]'
+      - '🇺🇸US_10|208KB/s|A004-260618 [003fe724f35e]'
+      - '🇨🇦CA_1|200KB/s|B007-260618 [00ab7b01c1d4]'
+      - '🇬🇧GB_3|338KB/s|P002-260618 [07696f627098]'
+      - '🇬🇧GB_5|177KB/s|A001-260618 [131a82350708]'
+      - '❓Other_1|224KB/s|A003-260618 [14d994c4b1df]'
+      - '🇷🇴RO_5|236KB/s|R002-260618 [16766d4073c8]'
+      - '🇷🇴RO_1|219KB/s|R002-260618 [16b7d44488cc]'
+      - '🇺🇸US_8|204KB/s|A004-260618 [1e187642b8a8]'
+      - '🇳🇱NL_18|260KB/s|B007-260618 [1e889a2f1dd7]'
+      - '🇬🇧GB_2|265KB/s|B007-260618 [2d029e8c2752]'
+      - '🇱🇹LT_3|207KB/s|M003-260806 [321b44bda66c]'
+      - '🇷🇴RO_2|240KB/s [35f7c2fa6776]'
+      - '🇳🇱NL_6|196KB/s|B007-260618 [38a58eed92c3]'
+      - '🇳🇱NL_11|137KB/s|P002-260618 [3f76c0832d7c]'
+      - '🇺🇸US_3|340KB/s|B007-260618 [3fe4e373545c]'
+      - '🇪🇸ES_1|252KB/s|M001-260618 [45222b7d9369]'
+      - '❓Other_2|280KB/s|B007-260618 [457ea0d80507]'
+      - '🇳🇱NL_12|268KB/s|A001-260618 [4c845a2985bd]'
+      - '🇳🇱NL_7|187KB/s|A004-260618 [55142f6dc811]'
+      - '🇬🇧GB_4|408KB/s|P002-260618 [5c0fda0cf0c0]'
+      - '🇬🇧GB_1|217KB/s|A004-260618 [65ca694663d7]'
+      - '🇳🇱NL_13|206KB/s|A001-260618 [6fec1090c91a]'
+      - '🇪🇸ES_2|197KB/s|M001-260618 [7535dd6e5863]'
+      - '🇷🇴RO_6|333KB/s|R002-260618 [7f81a7b258e8]'
+      - '🇳🇱NL_2|175KB/s|R002-260618 [8befcd8cfe66]'
+      - '🇱🇹LT_2|237KB/s|C002-260622 [903b7eca0f0e]'
+      - '🇳🇱NL_5|214KB/s|A003-260618 [911dbbbd2546]'
+      - '🇺🇸US_6|333KB/s|A004-260618 [920011e739f6]'
+      - '❓Other_3|164KB/s|R002-260618 [920854892a75]'
+      - '❓Other_7|178KB/s|B007-260618 [958e37083b9a]'
+      - '🇳🇱NL_9|349KB/s|F003-260618 [9c46564b9db2]'
+      - '🇷🇴RO_4|367KB/s|K001-260618 [9d68b1b368ba]'
+      - '🇸🇬SG_1|306KB/s|A004-260618 [9dd45947ba16]'
+      - '🇺🇸US_1|246KB/s [b3491eae71bd]'
+      - '🇳🇱NL_16|178KB/s|B007-260618 [bad5d6b0dd27]'
+      - '🇳🇱NL_4|361KB/s|C002-260622 [bd938769ebfd]'
+      - '🇳🇱NL_19|315KB/s|B007-260618 [c6373ce9393c]'
+      - '🇳🇱NL_22|134KB/s|M003-260806 [c6f86747176d]'
+      - '🇺🇸US_4|171KB/s|M003-260806 [c778053e3664]'
+      - '🇳🇱NL_10|172KB/s|A004-260618 [c9b3b407a3d5]'
+      - '🇳🇱NL_1|807KB/s|B007-260618 [ce79f61b5c4b]'
+      - '🇷🇴RO_3|251KB/s|Z001-260618 [d241efdf9146]'
+      - '🇳🇱NL_15|527KB/s|B004-260618 [d54852aebd1c]'
+      - '🇳🇱NL_21|154KB/s|K001-260618 [e33fb6223bc5]'
+      - '🇮🇹IT_1|298KB/s|A001-260618 [e4809b1905e0]'
+      - '🇺🇸US_9|309KB/s|A004-260618 [e5619ddf3e9b]'
+      - '🇦🇹AT_1|265KB/s|A004-260618 [e5d232a376a3]'
+      - '🇳🇱NL_17|238KB/s|B007-260618 [e7e321c9559a]'
+      - '🇱🇹LT_1|320KB/s|A004-260618 [e834c087b435]'
+      - '🇳🇱NL_8|171KB/s|A003-260618 [eb105df8a38d]'
+      - '🇸🇪SE_1|210KB/s|M003-260806 [ed43c082a1d4]'
+      - '🇺🇸US_2|235KB/s|M003-260806 [f6d8f9688b2e]'
   -
     name: '♻️ 自动选择'
     type: url-test
@@ -408,37 +611,58 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - '🇳🇱NL_1|249KB/s [067369cc7995]'
-      - '❓Other_1|185KB/s|A004-260618 [19fba271d84f]'
-      - '🇳🇱NL_6|740KB/s|K001-260618 [1a33049d81fc]'
-      - '🇺🇸US_3|171KB/s|A004-260618 [1f9abfc27052]'
-      - '❓Other_2|188KB/s|K001-260618 [27d93ee24a58]'
-      - '🇳🇱NL_2|203KB/s|B007-260618 [2fdffbe641e3]'
-      - '🇺🇸US_5|371KB/s|C001-260618 [397875ef0387]'
-      - '🇪🇸ES_1|199KB/s|M001-260618 [45222b7d9369]'
-      - '❓Other_4|201KB/s|B007-260618 [47906ab7b0db]'
-      - '🇷🇴RO_2|652KB/s|P002-260618 [4a642eb93bc8]'
-      - '🇬🇧GB_1|175KB/s|M003-260806 [697b143c2752]'
-      - '🇱🇹LT_1|622KB/s|C002-260622 [903b7eca0f0e]'
-      - '🇺🇸US_1|269KB/s|A004-260618 [920011e739f6]'
-      - '❓Other_5|208KB/s|M003-260806 [94578ee720eb]'
-      - '🇪🇸ES_2|264KB/s|B007-260618 [988c0c872127]'
-      - '🇷🇴RO_1|205KB/s|R002-260618 [a322bc46b8c1]'
-      - '🇳🇱NL_5|137KB/s|B007-260618 [aed67274f32d]'
-      - '❓Other_3|204KB/s|R002-260618 [b8e109e02989]'
-      - '🇩🇪DE_1|222KB/s|R002-260618 [b94e7870a5f6]'
-      - '🇷🇴RO_3|477KB/s|R002-260618 [baf2f18ca1c2]'
-      - '🇫🇷FR_1|215KB/s|R002-260618 [be42dcdcad27]'
-      - '🇳🇱NL_7|183KB/s|M003-260806 [c08341bdb3e9]'
-      - '🇮🇹IT_2|312KB/s|M003-260806 [c2847d2f2eac]'
-      - '🇺🇸US_2|305KB/s|A004-260618 [c3e9443dfc0d]'
-      - '🇩🇪DE_5|170KB/s|P002-260618 [d37bcfc01023]'
-      - '🇨🇦CA_1|194KB/s|B004-260618 [dd9116329f25]'
-      - '🇺🇸US_4|173KB/s|A004-260618 [ddeaecd61e5b]'
-      - '🇫🇷FR_2|209KB/s|R002-260618 [df3cefb034a8]'
-      - '🇳🇱NL_3|528KB/s|M003-260806 [dfc704c6bd97]'
-      - '🇫🇷FR_3|364KB/s|B004-260618 [dfe60763bd4e]'
-      - '🇮🇹IT_1|291KB/s|A001-260618 [e4809b1905e0]'
+      - '🇺🇸US_10|208KB/s|A004-260618 [003fe724f35e]'
+      - '🇨🇦CA_1|200KB/s|B007-260618 [00ab7b01c1d4]'
+      - '🇬🇧GB_3|338KB/s|P002-260618 [07696f627098]'
+      - '🇬🇧GB_5|177KB/s|A001-260618 [131a82350708]'
+      - '❓Other_1|224KB/s|A003-260618 [14d994c4b1df]'
+      - '🇷🇴RO_5|236KB/s|R002-260618 [16766d4073c8]'
+      - '🇷🇴RO_1|219KB/s|R002-260618 [16b7d44488cc]'
+      - '🇺🇸US_8|204KB/s|A004-260618 [1e187642b8a8]'
+      - '🇳🇱NL_18|260KB/s|B007-260618 [1e889a2f1dd7]'
+      - '🇬🇧GB_2|265KB/s|B007-260618 [2d029e8c2752]'
+      - '🇱🇹LT_3|207KB/s|M003-260806 [321b44bda66c]'
+      - '🇷🇴RO_2|240KB/s [35f7c2fa6776]'
+      - '🇳🇱NL_6|196KB/s|B007-260618 [38a58eed92c3]'
+      - '🇳🇱NL_11|137KB/s|P002-260618 [3f76c0832d7c]'
+      - '🇺🇸US_3|340KB/s|B007-260618 [3fe4e373545c]'
+      - '🇪🇸ES_1|252KB/s|M001-260618 [45222b7d9369]'
+      - '❓Other_2|280KB/s|B007-260618 [457ea0d80507]'
+      - '🇳🇱NL_12|268KB/s|A001-260618 [4c845a2985bd]'
+      - '🇳🇱NL_7|187KB/s|A004-260618 [55142f6dc811]'
+      - '🇬🇧GB_4|408KB/s|P002-260618 [5c0fda0cf0c0]'
+      - '🇬🇧GB_1|217KB/s|A004-260618 [65ca694663d7]'
+      - '🇳🇱NL_13|206KB/s|A001-260618 [6fec1090c91a]'
+      - '🇪🇸ES_2|197KB/s|M001-260618 [7535dd6e5863]'
+      - '🇷🇴RO_6|333KB/s|R002-260618 [7f81a7b258e8]'
+      - '🇳🇱NL_2|175KB/s|R002-260618 [8befcd8cfe66]'
+      - '🇱🇹LT_2|237KB/s|C002-260622 [903b7eca0f0e]'
+      - '🇳🇱NL_5|214KB/s|A003-260618 [911dbbbd2546]'
+      - '🇺🇸US_6|333KB/s|A004-260618 [920011e739f6]'
+      - '❓Other_3|164KB/s|R002-260618 [920854892a75]'
+      - '❓Other_7|178KB/s|B007-260618 [958e37083b9a]'
+      - '🇳🇱NL_9|349KB/s|F003-260618 [9c46564b9db2]'
+      - '🇷🇴RO_4|367KB/s|K001-260618 [9d68b1b368ba]'
+      - '🇸🇬SG_1|306KB/s|A004-260618 [9dd45947ba16]'
+      - '🇺🇸US_1|246KB/s [b3491eae71bd]'
+      - '🇳🇱NL_16|178KB/s|B007-260618 [bad5d6b0dd27]'
+      - '🇳🇱NL_4|361KB/s|C002-260622 [bd938769ebfd]'
+      - '🇳🇱NL_19|315KB/s|B007-260618 [c6373ce9393c]'
+      - '🇳🇱NL_22|134KB/s|M003-260806 [c6f86747176d]'
+      - '🇺🇸US_4|171KB/s|M003-260806 [c778053e3664]'
+      - '🇳🇱NL_10|172KB/s|A004-260618 [c9b3b407a3d5]'
+      - '🇳🇱NL_1|807KB/s|B007-260618 [ce79f61b5c4b]'
+      - '🇷🇴RO_3|251KB/s|Z001-260618 [d241efdf9146]'
+      - '🇳🇱NL_15|527KB/s|B004-260618 [d54852aebd1c]'
+      - '🇳🇱NL_21|154KB/s|K001-260618 [e33fb6223bc5]'
+      - '🇮🇹IT_1|298KB/s|A001-260618 [e4809b1905e0]'
+      - '🇺🇸US_9|309KB/s|A004-260618 [e5619ddf3e9b]'
+      - '🇦🇹AT_1|265KB/s|A004-260618 [e5d232a376a3]'
+      - '🇳🇱NL_17|238KB/s|B007-260618 [e7e321c9559a]'
+      - '🇱🇹LT_1|320KB/s|A004-260618 [e834c087b435]'
+      - '🇳🇱NL_8|171KB/s|A003-260618 [eb105df8a38d]'
+      - '🇸🇪SE_1|210KB/s|M003-260806 [ed43c082a1d4]'
+      - '🇺🇸US_2|235KB/s|M003-260806 [f6d8f9688b2e]'
   -
     name: '🌍 国外媒体'
     type: select
@@ -446,148 +670,232 @@ proxy-groups:
       - '🚀 节点选择'
       - '♻️ 自动选择'
       - '🎯 全球直连'
-      - '🇳🇱NL_1|249KB/s [067369cc7995]'
-      - '❓Other_1|185KB/s|A004-260618 [19fba271d84f]'
-      - '🇳🇱NL_6|740KB/s|K001-260618 [1a33049d81fc]'
-      - '🇺🇸US_3|171KB/s|A004-260618 [1f9abfc27052]'
-      - '❓Other_2|188KB/s|K001-260618 [27d93ee24a58]'
-      - '🇳🇱NL_2|203KB/s|B007-260618 [2fdffbe641e3]'
-      - '🇺🇸US_5|371KB/s|C001-260618 [397875ef0387]'
-      - '🇪🇸ES_1|199KB/s|M001-260618 [45222b7d9369]'
-      - '❓Other_4|201KB/s|B007-260618 [47906ab7b0db]'
-      - '🇷🇴RO_2|652KB/s|P002-260618 [4a642eb93bc8]'
-      - '🇬🇧GB_1|175KB/s|M003-260806 [697b143c2752]'
-      - '🇱🇹LT_1|622KB/s|C002-260622 [903b7eca0f0e]'
-      - '🇺🇸US_1|269KB/s|A004-260618 [920011e739f6]'
-      - '❓Other_5|208KB/s|M003-260806 [94578ee720eb]'
-      - '🇪🇸ES_2|264KB/s|B007-260618 [988c0c872127]'
-      - '🇷🇴RO_1|205KB/s|R002-260618 [a322bc46b8c1]'
-      - '🇳🇱NL_5|137KB/s|B007-260618 [aed67274f32d]'
-      - '❓Other_3|204KB/s|R002-260618 [b8e109e02989]'
-      - '🇩🇪DE_1|222KB/s|R002-260618 [b94e7870a5f6]'
-      - '🇷🇴RO_3|477KB/s|R002-260618 [baf2f18ca1c2]'
-      - '🇫🇷FR_1|215KB/s|R002-260618 [be42dcdcad27]'
-      - '🇳🇱NL_7|183KB/s|M003-260806 [c08341bdb3e9]'
-      - '🇮🇹IT_2|312KB/s|M003-260806 [c2847d2f2eac]'
-      - '🇺🇸US_2|305KB/s|A004-260618 [c3e9443dfc0d]'
-      - '🇩🇪DE_5|170KB/s|P002-260618 [d37bcfc01023]'
-      - '🇨🇦CA_1|194KB/s|B004-260618 [dd9116329f25]'
-      - '🇺🇸US_4|173KB/s|A004-260618 [ddeaecd61e5b]'
-      - '🇫🇷FR_2|209KB/s|R002-260618 [df3cefb034a8]'
-      - '🇳🇱NL_3|528KB/s|M003-260806 [dfc704c6bd97]'
-      - '🇫🇷FR_3|364KB/s|B004-260618 [dfe60763bd4e]'
-      - '🇮🇹IT_1|291KB/s|A001-260618 [e4809b1905e0]'
+      - '🇺🇸US_10|208KB/s|A004-260618 [003fe724f35e]'
+      - '🇨🇦CA_1|200KB/s|B007-260618 [00ab7b01c1d4]'
+      - '🇬🇧GB_3|338KB/s|P002-260618 [07696f627098]'
+      - '🇬🇧GB_5|177KB/s|A001-260618 [131a82350708]'
+      - '❓Other_1|224KB/s|A003-260618 [14d994c4b1df]'
+      - '🇷🇴RO_5|236KB/s|R002-260618 [16766d4073c8]'
+      - '🇷🇴RO_1|219KB/s|R002-260618 [16b7d44488cc]'
+      - '🇺🇸US_8|204KB/s|A004-260618 [1e187642b8a8]'
+      - '🇳🇱NL_18|260KB/s|B007-260618 [1e889a2f1dd7]'
+      - '🇬🇧GB_2|265KB/s|B007-260618 [2d029e8c2752]'
+      - '🇱🇹LT_3|207KB/s|M003-260806 [321b44bda66c]'
+      - '🇷🇴RO_2|240KB/s [35f7c2fa6776]'
+      - '🇳🇱NL_6|196KB/s|B007-260618 [38a58eed92c3]'
+      - '🇳🇱NL_11|137KB/s|P002-260618 [3f76c0832d7c]'
+      - '🇺🇸US_3|340KB/s|B007-260618 [3fe4e373545c]'
+      - '🇪🇸ES_1|252KB/s|M001-260618 [45222b7d9369]'
+      - '❓Other_2|280KB/s|B007-260618 [457ea0d80507]'
+      - '🇳🇱NL_12|268KB/s|A001-260618 [4c845a2985bd]'
+      - '🇳🇱NL_7|187KB/s|A004-260618 [55142f6dc811]'
+      - '🇬🇧GB_4|408KB/s|P002-260618 [5c0fda0cf0c0]'
+      - '🇬🇧GB_1|217KB/s|A004-260618 [65ca694663d7]'
+      - '🇳🇱NL_13|206KB/s|A001-260618 [6fec1090c91a]'
+      - '🇪🇸ES_2|197KB/s|M001-260618 [7535dd6e5863]'
+      - '🇷🇴RO_6|333KB/s|R002-260618 [7f81a7b258e8]'
+      - '🇳🇱NL_2|175KB/s|R002-260618 [8befcd8cfe66]'
+      - '🇱🇹LT_2|237KB/s|C002-260622 [903b7eca0f0e]'
+      - '🇳🇱NL_5|214KB/s|A003-260618 [911dbbbd2546]'
+      - '🇺🇸US_6|333KB/s|A004-260618 [920011e739f6]'
+      - '❓Other_3|164KB/s|R002-260618 [920854892a75]'
+      - '❓Other_7|178KB/s|B007-260618 [958e37083b9a]'
+      - '🇳🇱NL_9|349KB/s|F003-260618 [9c46564b9db2]'
+      - '🇷🇴RO_4|367KB/s|K001-260618 [9d68b1b368ba]'
+      - '🇸🇬SG_1|306KB/s|A004-260618 [9dd45947ba16]'
+      - '🇺🇸US_1|246KB/s [b3491eae71bd]'
+      - '🇳🇱NL_16|178KB/s|B007-260618 [bad5d6b0dd27]'
+      - '🇳🇱NL_4|361KB/s|C002-260622 [bd938769ebfd]'
+      - '🇳🇱NL_19|315KB/s|B007-260618 [c6373ce9393c]'
+      - '🇳🇱NL_22|134KB/s|M003-260806 [c6f86747176d]'
+      - '🇺🇸US_4|171KB/s|M003-260806 [c778053e3664]'
+      - '🇳🇱NL_10|172KB/s|A004-260618 [c9b3b407a3d5]'
+      - '🇳🇱NL_1|807KB/s|B007-260618 [ce79f61b5c4b]'
+      - '🇷🇴RO_3|251KB/s|Z001-260618 [d241efdf9146]'
+      - '🇳🇱NL_15|527KB/s|B004-260618 [d54852aebd1c]'
+      - '🇳🇱NL_21|154KB/s|K001-260618 [e33fb6223bc5]'
+      - '🇮🇹IT_1|298KB/s|A001-260618 [e4809b1905e0]'
+      - '🇺🇸US_9|309KB/s|A004-260618 [e5619ddf3e9b]'
+      - '🇦🇹AT_1|265KB/s|A004-260618 [e5d232a376a3]'
+      - '🇳🇱NL_17|238KB/s|B007-260618 [e7e321c9559a]'
+      - '🇱🇹LT_1|320KB/s|A004-260618 [e834c087b435]'
+      - '🇳🇱NL_8|171KB/s|A003-260618 [eb105df8a38d]'
+      - '🇸🇪SE_1|210KB/s|M003-260806 [ed43c082a1d4]'
+      - '🇺🇸US_2|235KB/s|M003-260806 [f6d8f9688b2e]'
   -
     name: '📲 电报信息'
     type: select
     proxies:
       - '🚀 节点选择'
       - '🎯 全球直连'
-      - '🇳🇱NL_1|249KB/s [067369cc7995]'
-      - '❓Other_1|185KB/s|A004-260618 [19fba271d84f]'
-      - '🇳🇱NL_6|740KB/s|K001-260618 [1a33049d81fc]'
-      - '🇺🇸US_3|171KB/s|A004-260618 [1f9abfc27052]'
-      - '❓Other_2|188KB/s|K001-260618 [27d93ee24a58]'
-      - '🇳🇱NL_2|203KB/s|B007-260618 [2fdffbe641e3]'
-      - '🇺🇸US_5|371KB/s|C001-260618 [397875ef0387]'
-      - '🇪🇸ES_1|199KB/s|M001-260618 [45222b7d9369]'
-      - '❓Other_4|201KB/s|B007-260618 [47906ab7b0db]'
-      - '🇷🇴RO_2|652KB/s|P002-260618 [4a642eb93bc8]'
-      - '🇬🇧GB_1|175KB/s|M003-260806 [697b143c2752]'
-      - '🇱🇹LT_1|622KB/s|C002-260622 [903b7eca0f0e]'
-      - '🇺🇸US_1|269KB/s|A004-260618 [920011e739f6]'
-      - '❓Other_5|208KB/s|M003-260806 [94578ee720eb]'
-      - '🇪🇸ES_2|264KB/s|B007-260618 [988c0c872127]'
-      - '🇷🇴RO_1|205KB/s|R002-260618 [a322bc46b8c1]'
-      - '🇳🇱NL_5|137KB/s|B007-260618 [aed67274f32d]'
-      - '❓Other_3|204KB/s|R002-260618 [b8e109e02989]'
-      - '🇩🇪DE_1|222KB/s|R002-260618 [b94e7870a5f6]'
-      - '🇷🇴RO_3|477KB/s|R002-260618 [baf2f18ca1c2]'
-      - '🇫🇷FR_1|215KB/s|R002-260618 [be42dcdcad27]'
-      - '🇳🇱NL_7|183KB/s|M003-260806 [c08341bdb3e9]'
-      - '🇮🇹IT_2|312KB/s|M003-260806 [c2847d2f2eac]'
-      - '🇺🇸US_2|305KB/s|A004-260618 [c3e9443dfc0d]'
-      - '🇩🇪DE_5|170KB/s|P002-260618 [d37bcfc01023]'
-      - '🇨🇦CA_1|194KB/s|B004-260618 [dd9116329f25]'
-      - '🇺🇸US_4|173KB/s|A004-260618 [ddeaecd61e5b]'
-      - '🇫🇷FR_2|209KB/s|R002-260618 [df3cefb034a8]'
-      - '🇳🇱NL_3|528KB/s|M003-260806 [dfc704c6bd97]'
-      - '🇫🇷FR_3|364KB/s|B004-260618 [dfe60763bd4e]'
-      - '🇮🇹IT_1|291KB/s|A001-260618 [e4809b1905e0]'
+      - '🇺🇸US_10|208KB/s|A004-260618 [003fe724f35e]'
+      - '🇨🇦CA_1|200KB/s|B007-260618 [00ab7b01c1d4]'
+      - '🇬🇧GB_3|338KB/s|P002-260618 [07696f627098]'
+      - '🇬🇧GB_5|177KB/s|A001-260618 [131a82350708]'
+      - '❓Other_1|224KB/s|A003-260618 [14d994c4b1df]'
+      - '🇷🇴RO_5|236KB/s|R002-260618 [16766d4073c8]'
+      - '🇷🇴RO_1|219KB/s|R002-260618 [16b7d44488cc]'
+      - '🇺🇸US_8|204KB/s|A004-260618 [1e187642b8a8]'
+      - '🇳🇱NL_18|260KB/s|B007-260618 [1e889a2f1dd7]'
+      - '🇬🇧GB_2|265KB/s|B007-260618 [2d029e8c2752]'
+      - '🇱🇹LT_3|207KB/s|M003-260806 [321b44bda66c]'
+      - '🇷🇴RO_2|240KB/s [35f7c2fa6776]'
+      - '🇳🇱NL_6|196KB/s|B007-260618 [38a58eed92c3]'
+      - '🇳🇱NL_11|137KB/s|P002-260618 [3f76c0832d7c]'
+      - '🇺🇸US_3|340KB/s|B007-260618 [3fe4e373545c]'
+      - '🇪🇸ES_1|252KB/s|M001-260618 [45222b7d9369]'
+      - '❓Other_2|280KB/s|B007-260618 [457ea0d80507]'
+      - '🇳🇱NL_12|268KB/s|A001-260618 [4c845a2985bd]'
+      - '🇳🇱NL_7|187KB/s|A004-260618 [55142f6dc811]'
+      - '🇬🇧GB_4|408KB/s|P002-260618 [5c0fda0cf0c0]'
+      - '🇬🇧GB_1|217KB/s|A004-260618 [65ca694663d7]'
+      - '🇳🇱NL_13|206KB/s|A001-260618 [6fec1090c91a]'
+      - '🇪🇸ES_2|197KB/s|M001-260618 [7535dd6e5863]'
+      - '🇷🇴RO_6|333KB/s|R002-260618 [7f81a7b258e8]'
+      - '🇳🇱NL_2|175KB/s|R002-260618 [8befcd8cfe66]'
+      - '🇱🇹LT_2|237KB/s|C002-260622 [903b7eca0f0e]'
+      - '🇳🇱NL_5|214KB/s|A003-260618 [911dbbbd2546]'
+      - '🇺🇸US_6|333KB/s|A004-260618 [920011e739f6]'
+      - '❓Other_3|164KB/s|R002-260618 [920854892a75]'
+      - '❓Other_7|178KB/s|B007-260618 [958e37083b9a]'
+      - '🇳🇱NL_9|349KB/s|F003-260618 [9c46564b9db2]'
+      - '🇷🇴RO_4|367KB/s|K001-260618 [9d68b1b368ba]'
+      - '🇸🇬SG_1|306KB/s|A004-260618 [9dd45947ba16]'
+      - '🇺🇸US_1|246KB/s [b3491eae71bd]'
+      - '🇳🇱NL_16|178KB/s|B007-260618 [bad5d6b0dd27]'
+      - '🇳🇱NL_4|361KB/s|C002-260622 [bd938769ebfd]'
+      - '🇳🇱NL_19|315KB/s|B007-260618 [c6373ce9393c]'
+      - '🇳🇱NL_22|134KB/s|M003-260806 [c6f86747176d]'
+      - '🇺🇸US_4|171KB/s|M003-260806 [c778053e3664]'
+      - '🇳🇱NL_10|172KB/s|A004-260618 [c9b3b407a3d5]'
+      - '🇳🇱NL_1|807KB/s|B007-260618 [ce79f61b5c4b]'
+      - '🇷🇴RO_3|251KB/s|Z001-260618 [d241efdf9146]'
+      - '🇳🇱NL_15|527KB/s|B004-260618 [d54852aebd1c]'
+      - '🇳🇱NL_21|154KB/s|K001-260618 [e33fb6223bc5]'
+      - '🇮🇹IT_1|298KB/s|A001-260618 [e4809b1905e0]'
+      - '🇺🇸US_9|309KB/s|A004-260618 [e5619ddf3e9b]'
+      - '🇦🇹AT_1|265KB/s|A004-260618 [e5d232a376a3]'
+      - '🇳🇱NL_17|238KB/s|B007-260618 [e7e321c9559a]'
+      - '🇱🇹LT_1|320KB/s|A004-260618 [e834c087b435]'
+      - '🇳🇱NL_8|171KB/s|A003-260618 [eb105df8a38d]'
+      - '🇸🇪SE_1|210KB/s|M003-260806 [ed43c082a1d4]'
+      - '🇺🇸US_2|235KB/s|M003-260806 [f6d8f9688b2e]'
   -
     name: 'Ⓜ️ 微软服务'
     type: select
     proxies:
       - '🎯 全球直连'
       - '🚀 节点选择'
-      - '🇳🇱NL_1|249KB/s [067369cc7995]'
-      - '❓Other_1|185KB/s|A004-260618 [19fba271d84f]'
-      - '🇳🇱NL_6|740KB/s|K001-260618 [1a33049d81fc]'
-      - '🇺🇸US_3|171KB/s|A004-260618 [1f9abfc27052]'
-      - '❓Other_2|188KB/s|K001-260618 [27d93ee24a58]'
-      - '🇳🇱NL_2|203KB/s|B007-260618 [2fdffbe641e3]'
-      - '🇺🇸US_5|371KB/s|C001-260618 [397875ef0387]'
-      - '🇪🇸ES_1|199KB/s|M001-260618 [45222b7d9369]'
-      - '❓Other_4|201KB/s|B007-260618 [47906ab7b0db]'
-      - '🇷🇴RO_2|652KB/s|P002-260618 [4a642eb93bc8]'
-      - '🇬🇧GB_1|175KB/s|M003-260806 [697b143c2752]'
-      - '🇱🇹LT_1|622KB/s|C002-260622 [903b7eca0f0e]'
-      - '🇺🇸US_1|269KB/s|A004-260618 [920011e739f6]'
-      - '❓Other_5|208KB/s|M003-260806 [94578ee720eb]'
-      - '🇪🇸ES_2|264KB/s|B007-260618 [988c0c872127]'
-      - '🇷🇴RO_1|205KB/s|R002-260618 [a322bc46b8c1]'
-      - '🇳🇱NL_5|137KB/s|B007-260618 [aed67274f32d]'
-      - '❓Other_3|204KB/s|R002-260618 [b8e109e02989]'
-      - '🇩🇪DE_1|222KB/s|R002-260618 [b94e7870a5f6]'
-      - '🇷🇴RO_3|477KB/s|R002-260618 [baf2f18ca1c2]'
-      - '🇫🇷FR_1|215KB/s|R002-260618 [be42dcdcad27]'
-      - '🇳🇱NL_7|183KB/s|M003-260806 [c08341bdb3e9]'
-      - '🇮🇹IT_2|312KB/s|M003-260806 [c2847d2f2eac]'
-      - '🇺🇸US_2|305KB/s|A004-260618 [c3e9443dfc0d]'
-      - '🇩🇪DE_5|170KB/s|P002-260618 [d37bcfc01023]'
-      - '🇨🇦CA_1|194KB/s|B004-260618 [dd9116329f25]'
-      - '🇺🇸US_4|173KB/s|A004-260618 [ddeaecd61e5b]'
-      - '🇫🇷FR_2|209KB/s|R002-260618 [df3cefb034a8]'
-      - '🇳🇱NL_3|528KB/s|M003-260806 [dfc704c6bd97]'
-      - '🇫🇷FR_3|364KB/s|B004-260618 [dfe60763bd4e]'
-      - '🇮🇹IT_1|291KB/s|A001-260618 [e4809b1905e0]'
+      - '🇺🇸US_10|208KB/s|A004-260618 [003fe724f35e]'
+      - '🇨🇦CA_1|200KB/s|B007-260618 [00ab7b01c1d4]'
+      - '🇬🇧GB_3|338KB/s|P002-260618 [07696f627098]'
+      - '🇬🇧GB_5|177KB/s|A001-260618 [131a82350708]'
+      - '❓Other_1|224KB/s|A003-260618 [14d994c4b1df]'
+      - '🇷🇴RO_5|236KB/s|R002-260618 [16766d4073c8]'
+      - '🇷🇴RO_1|219KB/s|R002-260618 [16b7d44488cc]'
+      - '🇺🇸US_8|204KB/s|A004-260618 [1e187642b8a8]'
+      - '🇳🇱NL_18|260KB/s|B007-260618 [1e889a2f1dd7]'
+      - '🇬🇧GB_2|265KB/s|B007-260618 [2d029e8c2752]'
+      - '🇱🇹LT_3|207KB/s|M003-260806 [321b44bda66c]'
+      - '🇷🇴RO_2|240KB/s [35f7c2fa6776]'
+      - '🇳🇱NL_6|196KB/s|B007-260618 [38a58eed92c3]'
+      - '🇳🇱NL_11|137KB/s|P002-260618 [3f76c0832d7c]'
+      - '🇺🇸US_3|340KB/s|B007-260618 [3fe4e373545c]'
+      - '🇪🇸ES_1|252KB/s|M001-260618 [45222b7d9369]'
+      - '❓Other_2|280KB/s|B007-260618 [457ea0d80507]'
+      - '🇳🇱NL_12|268KB/s|A001-260618 [4c845a2985bd]'
+      - '🇳🇱NL_7|187KB/s|A004-260618 [55142f6dc811]'
+      - '🇬🇧GB_4|408KB/s|P002-260618 [5c0fda0cf0c0]'
+      - '🇬🇧GB_1|217KB/s|A004-260618 [65ca694663d7]'
+      - '🇳🇱NL_13|206KB/s|A001-260618 [6fec1090c91a]'
+      - '🇪🇸ES_2|197KB/s|M001-260618 [7535dd6e5863]'
+      - '🇷🇴RO_6|333KB/s|R002-260618 [7f81a7b258e8]'
+      - '🇳🇱NL_2|175KB/s|R002-260618 [8befcd8cfe66]'
+      - '🇱🇹LT_2|237KB/s|C002-260622 [903b7eca0f0e]'
+      - '🇳🇱NL_5|214KB/s|A003-260618 [911dbbbd2546]'
+      - '🇺🇸US_6|333KB/s|A004-260618 [920011e739f6]'
+      - '❓Other_3|164KB/s|R002-260618 [920854892a75]'
+      - '❓Other_7|178KB/s|B007-260618 [958e37083b9a]'
+      - '🇳🇱NL_9|349KB/s|F003-260618 [9c46564b9db2]'
+      - '🇷🇴RO_4|367KB/s|K001-260618 [9d68b1b368ba]'
+      - '🇸🇬SG_1|306KB/s|A004-260618 [9dd45947ba16]'
+      - '🇺🇸US_1|246KB/s [b3491eae71bd]'
+      - '🇳🇱NL_16|178KB/s|B007-260618 [bad5d6b0dd27]'
+      - '🇳🇱NL_4|361KB/s|C002-260622 [bd938769ebfd]'
+      - '🇳🇱NL_19|315KB/s|B007-260618 [c6373ce9393c]'
+      - '🇳🇱NL_22|134KB/s|M003-260806 [c6f86747176d]'
+      - '🇺🇸US_4|171KB/s|M003-260806 [c778053e3664]'
+      - '🇳🇱NL_10|172KB/s|A004-260618 [c9b3b407a3d5]'
+      - '🇳🇱NL_1|807KB/s|B007-260618 [ce79f61b5c4b]'
+      - '🇷🇴RO_3|251KB/s|Z001-260618 [d241efdf9146]'
+      - '🇳🇱NL_15|527KB/s|B004-260618 [d54852aebd1c]'
+      - '🇳🇱NL_21|154KB/s|K001-260618 [e33fb6223bc5]'
+      - '🇮🇹IT_1|298KB/s|A001-260618 [e4809b1905e0]'
+      - '🇺🇸US_9|309KB/s|A004-260618 [e5619ddf3e9b]'
+      - '🇦🇹AT_1|265KB/s|A004-260618 [e5d232a376a3]'
+      - '🇳🇱NL_17|238KB/s|B007-260618 [e7e321c9559a]'
+      - '🇱🇹LT_1|320KB/s|A004-260618 [e834c087b435]'
+      - '🇳🇱NL_8|171KB/s|A003-260618 [eb105df8a38d]'
+      - '🇸🇪SE_1|210KB/s|M003-260806 [ed43c082a1d4]'
+      - '🇺🇸US_2|235KB/s|M003-260806 [f6d8f9688b2e]'
   -
     name: '🍎 苹果服务'
     type: select
     proxies:
       - '🚀 节点选择'
       - '🎯 全球直连'
-      - '🇳🇱NL_1|249KB/s [067369cc7995]'
-      - '❓Other_1|185KB/s|A004-260618 [19fba271d84f]'
-      - '🇳🇱NL_6|740KB/s|K001-260618 [1a33049d81fc]'
-      - '🇺🇸US_3|171KB/s|A004-260618 [1f9abfc27052]'
-      - '❓Other_2|188KB/s|K001-260618 [27d93ee24a58]'
-      - '🇳🇱NL_2|203KB/s|B007-260618 [2fdffbe641e3]'
-      - '🇺🇸US_5|371KB/s|C001-260618 [397875ef0387]'
-      - '🇪🇸ES_1|199KB/s|M001-260618 [45222b7d9369]'
-      - '❓Other_4|201KB/s|B007-260618 [47906ab7b0db]'
-      - '🇷🇴RO_2|652KB/s|P002-260618 [4a642eb93bc8]'
-      - '🇬🇧GB_1|175KB/s|M003-260806 [697b143c2752]'
-      - '🇱🇹LT_1|622KB/s|C002-260622 [903b7eca0f0e]'
-      - '🇺🇸US_1|269KB/s|A004-260618 [920011e739f6]'
-      - '❓Other_5|208KB/s|M003-260806 [94578ee720eb]'
-      - '🇪🇸ES_2|264KB/s|B007-260618 [988c0c872127]'
-      - '🇷🇴RO_1|205KB/s|R002-260618 [a322bc46b8c1]'
-      - '🇳🇱NL_5|137KB/s|B007-260618 [aed67274f32d]'
-      - '❓Other_3|204KB/s|R002-260618 [b8e109e02989]'
-      - '🇩🇪DE_1|222KB/s|R002-260618 [b94e7870a5f6]'
-      - '🇷🇴RO_3|477KB/s|R002-260618 [baf2f18ca1c2]'
-      - '🇫🇷FR_1|215KB/s|R002-260618 [be42dcdcad27]'
-      - '🇳🇱NL_7|183KB/s|M003-260806 [c08341bdb3e9]'
-      - '🇮🇹IT_2|312KB/s|M003-260806 [c2847d2f2eac]'
-      - '🇺🇸US_2|305KB/s|A004-260618 [c3e9443dfc0d]'
-      - '🇩🇪DE_5|170KB/s|P002-260618 [d37bcfc01023]'
-      - '🇨🇦CA_1|194KB/s|B004-260618 [dd9116329f25]'
-      - '🇺🇸US_4|173KB/s|A004-260618 [ddeaecd61e5b]'
-      - '🇫🇷FR_2|209KB/s|R002-260618 [df3cefb034a8]'
-      - '🇳🇱NL_3|528KB/s|M003-260806 [dfc704c6bd97]'
-      - '🇫🇷FR_3|364KB/s|B004-260618 [dfe60763bd4e]'
-      - '🇮🇹IT_1|291KB/s|A001-260618 [e4809b1905e0]'
+      - '🇺🇸US_10|208KB/s|A004-260618 [003fe724f35e]'
+      - '🇨🇦CA_1|200KB/s|B007-260618 [00ab7b01c1d4]'
+      - '🇬🇧GB_3|338KB/s|P002-260618 [07696f627098]'
+      - '🇬🇧GB_5|177KB/s|A001-260618 [131a82350708]'
+      - '❓Other_1|224KB/s|A003-260618 [14d994c4b1df]'
+      - '🇷🇴RO_5|236KB/s|R002-260618 [16766d4073c8]'
+      - '🇷🇴RO_1|219KB/s|R002-260618 [16b7d44488cc]'
+      - '🇺🇸US_8|204KB/s|A004-260618 [1e187642b8a8]'
+      - '🇳🇱NL_18|260KB/s|B007-260618 [1e889a2f1dd7]'
+      - '🇬🇧GB_2|265KB/s|B007-260618 [2d029e8c2752]'
+      - '🇱🇹LT_3|207KB/s|M003-260806 [321b44bda66c]'
+      - '🇷🇴RO_2|240KB/s [35f7c2fa6776]'
+      - '🇳🇱NL_6|196KB/s|B007-260618 [38a58eed92c3]'
+      - '🇳🇱NL_11|137KB/s|P002-260618 [3f76c0832d7c]'
+      - '🇺🇸US_3|340KB/s|B007-260618 [3fe4e373545c]'
+      - '🇪🇸ES_1|252KB/s|M001-260618 [45222b7d9369]'
+      - '❓Other_2|280KB/s|B007-260618 [457ea0d80507]'
+      - '🇳🇱NL_12|268KB/s|A001-260618 [4c845a2985bd]'
+      - '🇳🇱NL_7|187KB/s|A004-260618 [55142f6dc811]'
+      - '🇬🇧GB_4|408KB/s|P002-260618 [5c0fda0cf0c0]'
+      - '🇬🇧GB_1|217KB/s|A004-260618 [65ca694663d7]'
+      - '🇳🇱NL_13|206KB/s|A001-260618 [6fec1090c91a]'
+      - '🇪🇸ES_2|197KB/s|M001-260618 [7535dd6e5863]'
+      - '🇷🇴RO_6|333KB/s|R002-260618 [7f81a7b258e8]'
+      - '🇳🇱NL_2|175KB/s|R002-260618 [8befcd8cfe66]'
+      - '🇱🇹LT_2|237KB/s|C002-260622 [903b7eca0f0e]'
+      - '🇳🇱NL_5|214KB/s|A003-260618 [911dbbbd2546]'
+      - '🇺🇸US_6|333KB/s|A004-260618 [920011e739f6]'
+      - '❓Other_3|164KB/s|R002-260618 [920854892a75]'
+      - '❓Other_7|178KB/s|B007-260618 [958e37083b9a]'
+      - '🇳🇱NL_9|349KB/s|F003-260618 [9c46564b9db2]'
+      - '🇷🇴RO_4|367KB/s|K001-260618 [9d68b1b368ba]'
+      - '🇸🇬SG_1|306KB/s|A004-260618 [9dd45947ba16]'
+      - '🇺🇸US_1|246KB/s [b3491eae71bd]'
+      - '🇳🇱NL_16|178KB/s|B007-260618 [bad5d6b0dd27]'
+      - '🇳🇱NL_4|361KB/s|C002-260622 [bd938769ebfd]'
+      - '🇳🇱NL_19|315KB/s|B007-260618 [c6373ce9393c]'
+      - '🇳🇱NL_22|134KB/s|M003-260806 [c6f86747176d]'
+      - '🇺🇸US_4|171KB/s|M003-260806 [c778053e3664]'
+      - '🇳🇱NL_10|172KB/s|A004-260618 [c9b3b407a3d5]'
+      - '🇳🇱NL_1|807KB/s|B007-260618 [ce79f61b5c4b]'
+      - '🇷🇴RO_3|251KB/s|Z001-260618 [d241efdf9146]'
+      - '🇳🇱NL_15|527KB/s|B004-260618 [d54852aebd1c]'
+      - '🇳🇱NL_21|154KB/s|K001-260618 [e33fb6223bc5]'
+      - '🇮🇹IT_1|298KB/s|A001-260618 [e4809b1905e0]'
+      - '🇺🇸US_9|309KB/s|A004-260618 [e5619ddf3e9b]'
+      - '🇦🇹AT_1|265KB/s|A004-260618 [e5d232a376a3]'
+      - '🇳🇱NL_17|238KB/s|B007-260618 [e7e321c9559a]'
+      - '🇱🇹LT_1|320KB/s|A004-260618 [e834c087b435]'
+      - '🇳🇱NL_8|171KB/s|A003-260618 [eb105df8a38d]'
+      - '🇸🇪SE_1|210KB/s|M003-260806 [ed43c082a1d4]'
+      - '🇺🇸US_2|235KB/s|M003-260806 [f6d8f9688b2e]'
   -
     name: '📢 谷歌FCM'
     type: select
@@ -595,37 +903,58 @@ proxy-groups:
       - '🚀 节点选择'
       - '🎯 全球直连'
       - '♻️ 自动选择'
-      - '🇳🇱NL_1|249KB/s [067369cc7995]'
-      - '❓Other_1|185KB/s|A004-260618 [19fba271d84f]'
-      - '🇳🇱NL_6|740KB/s|K001-260618 [1a33049d81fc]'
-      - '🇺🇸US_3|171KB/s|A004-260618 [1f9abfc27052]'
-      - '❓Other_2|188KB/s|K001-260618 [27d93ee24a58]'
-      - '🇳🇱NL_2|203KB/s|B007-260618 [2fdffbe641e3]'
-      - '🇺🇸US_5|371KB/s|C001-260618 [397875ef0387]'
-      - '🇪🇸ES_1|199KB/s|M001-260618 [45222b7d9369]'
-      - '❓Other_4|201KB/s|B007-260618 [47906ab7b0db]'
-      - '🇷🇴RO_2|652KB/s|P002-260618 [4a642eb93bc8]'
-      - '🇬🇧GB_1|175KB/s|M003-260806 [697b143c2752]'
-      - '🇱🇹LT_1|622KB/s|C002-260622 [903b7eca0f0e]'
-      - '🇺🇸US_1|269KB/s|A004-260618 [920011e739f6]'
-      - '❓Other_5|208KB/s|M003-260806 [94578ee720eb]'
-      - '🇪🇸ES_2|264KB/s|B007-260618 [988c0c872127]'
-      - '🇷🇴RO_1|205KB/s|R002-260618 [a322bc46b8c1]'
-      - '🇳🇱NL_5|137KB/s|B007-260618 [aed67274f32d]'
-      - '❓Other_3|204KB/s|R002-260618 [b8e109e02989]'
-      - '🇩🇪DE_1|222KB/s|R002-260618 [b94e7870a5f6]'
-      - '🇷🇴RO_3|477KB/s|R002-260618 [baf2f18ca1c2]'
-      - '🇫🇷FR_1|215KB/s|R002-260618 [be42dcdcad27]'
-      - '🇳🇱NL_7|183KB/s|M003-260806 [c08341bdb3e9]'
-      - '🇮🇹IT_2|312KB/s|M003-260806 [c2847d2f2eac]'
-      - '🇺🇸US_2|305KB/s|A004-260618 [c3e9443dfc0d]'
-      - '🇩🇪DE_5|170KB/s|P002-260618 [d37bcfc01023]'
-      - '🇨🇦CA_1|194KB/s|B004-260618 [dd9116329f25]'
-      - '🇺🇸US_4|173KB/s|A004-260618 [ddeaecd61e5b]'
-      - '🇫🇷FR_2|209KB/s|R002-260618 [df3cefb034a8]'
-      - '🇳🇱NL_3|528KB/s|M003-260806 [dfc704c6bd97]'
-      - '🇫🇷FR_3|364KB/s|B004-260618 [dfe60763bd4e]'
-      - '🇮🇹IT_1|291KB/s|A001-260618 [e4809b1905e0]'
+      - '🇺🇸US_10|208KB/s|A004-260618 [003fe724f35e]'
+      - '🇨🇦CA_1|200KB/s|B007-260618 [00ab7b01c1d4]'
+      - '🇬🇧GB_3|338KB/s|P002-260618 [07696f627098]'
+      - '🇬🇧GB_5|177KB/s|A001-260618 [131a82350708]'
+      - '❓Other_1|224KB/s|A003-260618 [14d994c4b1df]'
+      - '🇷🇴RO_5|236KB/s|R002-260618 [16766d4073c8]'
+      - '🇷🇴RO_1|219KB/s|R002-260618 [16b7d44488cc]'
+      - '🇺🇸US_8|204KB/s|A004-260618 [1e187642b8a8]'
+      - '🇳🇱NL_18|260KB/s|B007-260618 [1e889a2f1dd7]'
+      - '🇬🇧GB_2|265KB/s|B007-260618 [2d029e8c2752]'
+      - '🇱🇹LT_3|207KB/s|M003-260806 [321b44bda66c]'
+      - '🇷🇴RO_2|240KB/s [35f7c2fa6776]'
+      - '🇳🇱NL_6|196KB/s|B007-260618 [38a58eed92c3]'
+      - '🇳🇱NL_11|137KB/s|P002-260618 [3f76c0832d7c]'
+      - '🇺🇸US_3|340KB/s|B007-260618 [3fe4e373545c]'
+      - '🇪🇸ES_1|252KB/s|M001-260618 [45222b7d9369]'
+      - '❓Other_2|280KB/s|B007-260618 [457ea0d80507]'
+      - '🇳🇱NL_12|268KB/s|A001-260618 [4c845a2985bd]'
+      - '🇳🇱NL_7|187KB/s|A004-260618 [55142f6dc811]'
+      - '🇬🇧GB_4|408KB/s|P002-260618 [5c0fda0cf0c0]'
+      - '🇬🇧GB_1|217KB/s|A004-260618 [65ca694663d7]'
+      - '🇳🇱NL_13|206KB/s|A001-260618 [6fec1090c91a]'
+      - '🇪🇸ES_2|197KB/s|M001-260618 [7535dd6e5863]'
+      - '🇷🇴RO_6|333KB/s|R002-260618 [7f81a7b258e8]'
+      - '🇳🇱NL_2|175KB/s|R002-260618 [8befcd8cfe66]'
+      - '🇱🇹LT_2|237KB/s|C002-260622 [903b7eca0f0e]'
+      - '🇳🇱NL_5|214KB/s|A003-260618 [911dbbbd2546]'
+      - '🇺🇸US_6|333KB/s|A004-260618 [920011e739f6]'
+      - '❓Other_3|164KB/s|R002-260618 [920854892a75]'
+      - '❓Other_7|178KB/s|B007-260618 [958e37083b9a]'
+      - '🇳🇱NL_9|349KB/s|F003-260618 [9c46564b9db2]'
+      - '🇷🇴RO_4|367KB/s|K001-260618 [9d68b1b368ba]'
+      - '🇸🇬SG_1|306KB/s|A004-260618 [9dd45947ba16]'
+      - '🇺🇸US_1|246KB/s [b3491eae71bd]'
+      - '🇳🇱NL_16|178KB/s|B007-260618 [bad5d6b0dd27]'
+      - '🇳🇱NL_4|361KB/s|C002-260622 [bd938769ebfd]'
+      - '🇳🇱NL_19|315KB/s|B007-260618 [c6373ce9393c]'
+      - '🇳🇱NL_22|134KB/s|M003-260806 [c6f86747176d]'
+      - '🇺🇸US_4|171KB/s|M003-260806 [c778053e3664]'
+      - '🇳🇱NL_10|172KB/s|A004-260618 [c9b3b407a3d5]'
+      - '🇳🇱NL_1|807KB/s|B007-260618 [ce79f61b5c4b]'
+      - '🇷🇴RO_3|251KB/s|Z001-260618 [d241efdf9146]'
+      - '🇳🇱NL_15|527KB/s|B004-260618 [d54852aebd1c]'
+      - '🇳🇱NL_21|154KB/s|K001-260618 [e33fb6223bc5]'
+      - '🇮🇹IT_1|298KB/s|A001-260618 [e4809b1905e0]'
+      - '🇺🇸US_9|309KB/s|A004-260618 [e5619ddf3e9b]'
+      - '🇦🇹AT_1|265KB/s|A004-260618 [e5d232a376a3]'
+      - '🇳🇱NL_17|238KB/s|B007-260618 [e7e321c9559a]'
+      - '🇱🇹LT_1|320KB/s|A004-260618 [e834c087b435]'
+      - '🇳🇱NL_8|171KB/s|A003-260618 [eb105df8a38d]'
+      - '🇸🇪SE_1|210KB/s|M003-260806 [ed43c082a1d4]'
+      - '🇺🇸US_2|235KB/s|M003-260806 [f6d8f9688b2e]'
   -
     name: '🎯 全球直连'
     type: select
@@ -652,37 +981,58 @@ proxy-groups:
       - '🚀 节点选择'
       - '🎯 全球直连'
       - '♻️ 自动选择'
-      - '🇳🇱NL_1|249KB/s [067369cc7995]'
-      - '❓Other_1|185KB/s|A004-260618 [19fba271d84f]'
-      - '🇳🇱NL_6|740KB/s|K001-260618 [1a33049d81fc]'
-      - '🇺🇸US_3|171KB/s|A004-260618 [1f9abfc27052]'
-      - '❓Other_2|188KB/s|K001-260618 [27d93ee24a58]'
-      - '🇳🇱NL_2|203KB/s|B007-260618 [2fdffbe641e3]'
-      - '🇺🇸US_5|371KB/s|C001-260618 [397875ef0387]'
-      - '🇪🇸ES_1|199KB/s|M001-260618 [45222b7d9369]'
-      - '❓Other_4|201KB/s|B007-260618 [47906ab7b0db]'
-      - '🇷🇴RO_2|652KB/s|P002-260618 [4a642eb93bc8]'
-      - '🇬🇧GB_1|175KB/s|M003-260806 [697b143c2752]'
-      - '🇱🇹LT_1|622KB/s|C002-260622 [903b7eca0f0e]'
-      - '🇺🇸US_1|269KB/s|A004-260618 [920011e739f6]'
-      - '❓Other_5|208KB/s|M003-260806 [94578ee720eb]'
-      - '🇪🇸ES_2|264KB/s|B007-260618 [988c0c872127]'
-      - '🇷🇴RO_1|205KB/s|R002-260618 [a322bc46b8c1]'
-      - '🇳🇱NL_5|137KB/s|B007-260618 [aed67274f32d]'
-      - '❓Other_3|204KB/s|R002-260618 [b8e109e02989]'
-      - '🇩🇪DE_1|222KB/s|R002-260618 [b94e7870a5f6]'
-      - '🇷🇴RO_3|477KB/s|R002-260618 [baf2f18ca1c2]'
-      - '🇫🇷FR_1|215KB/s|R002-260618 [be42dcdcad27]'
-      - '🇳🇱NL_7|183KB/s|M003-260806 [c08341bdb3e9]'
-      - '🇮🇹IT_2|312KB/s|M003-260806 [c2847d2f2eac]'
-      - '🇺🇸US_2|305KB/s|A004-260618 [c3e9443dfc0d]'
-      - '🇩🇪DE_5|170KB/s|P002-260618 [d37bcfc01023]'
-      - '🇨🇦CA_1|194KB/s|B004-260618 [dd9116329f25]'
-      - '🇺🇸US_4|173KB/s|A004-260618 [ddeaecd61e5b]'
-      - '🇫🇷FR_2|209KB/s|R002-260618 [df3cefb034a8]'
-      - '🇳🇱NL_3|528KB/s|M003-260806 [dfc704c6bd97]'
-      - '🇫🇷FR_3|364KB/s|B004-260618 [dfe60763bd4e]'
-      - '🇮🇹IT_1|291KB/s|A001-260618 [e4809b1905e0]'
+      - '🇺🇸US_10|208KB/s|A004-260618 [003fe724f35e]'
+      - '🇨🇦CA_1|200KB/s|B007-260618 [00ab7b01c1d4]'
+      - '🇬🇧GB_3|338KB/s|P002-260618 [07696f627098]'
+      - '🇬🇧GB_5|177KB/s|A001-260618 [131a82350708]'
+      - '❓Other_1|224KB/s|A003-260618 [14d994c4b1df]'
+      - '🇷🇴RO_5|236KB/s|R002-260618 [16766d4073c8]'
+      - '🇷🇴RO_1|219KB/s|R002-260618 [16b7d44488cc]'
+      - '🇺🇸US_8|204KB/s|A004-260618 [1e187642b8a8]'
+      - '🇳🇱NL_18|260KB/s|B007-260618 [1e889a2f1dd7]'
+      - '🇬🇧GB_2|265KB/s|B007-260618 [2d029e8c2752]'
+      - '🇱🇹LT_3|207KB/s|M003-260806 [321b44bda66c]'
+      - '🇷🇴RO_2|240KB/s [35f7c2fa6776]'
+      - '🇳🇱NL_6|196KB/s|B007-260618 [38a58eed92c3]'
+      - '🇳🇱NL_11|137KB/s|P002-260618 [3f76c0832d7c]'
+      - '🇺🇸US_3|340KB/s|B007-260618 [3fe4e373545c]'
+      - '🇪🇸ES_1|252KB/s|M001-260618 [45222b7d9369]'
+      - '❓Other_2|280KB/s|B007-260618 [457ea0d80507]'
+      - '🇳🇱NL_12|268KB/s|A001-260618 [4c845a2985bd]'
+      - '🇳🇱NL_7|187KB/s|A004-260618 [55142f6dc811]'
+      - '🇬🇧GB_4|408KB/s|P002-260618 [5c0fda0cf0c0]'
+      - '🇬🇧GB_1|217KB/s|A004-260618 [65ca694663d7]'
+      - '🇳🇱NL_13|206KB/s|A001-260618 [6fec1090c91a]'
+      - '🇪🇸ES_2|197KB/s|M001-260618 [7535dd6e5863]'
+      - '🇷🇴RO_6|333KB/s|R002-260618 [7f81a7b258e8]'
+      - '🇳🇱NL_2|175KB/s|R002-260618 [8befcd8cfe66]'
+      - '🇱🇹LT_2|237KB/s|C002-260622 [903b7eca0f0e]'
+      - '🇳🇱NL_5|214KB/s|A003-260618 [911dbbbd2546]'
+      - '🇺🇸US_6|333KB/s|A004-260618 [920011e739f6]'
+      - '❓Other_3|164KB/s|R002-260618 [920854892a75]'
+      - '❓Other_7|178KB/s|B007-260618 [958e37083b9a]'
+      - '🇳🇱NL_9|349KB/s|F003-260618 [9c46564b9db2]'
+      - '🇷🇴RO_4|367KB/s|K001-260618 [9d68b1b368ba]'
+      - '🇸🇬SG_1|306KB/s|A004-260618 [9dd45947ba16]'
+      - '🇺🇸US_1|246KB/s [b3491eae71bd]'
+      - '🇳🇱NL_16|178KB/s|B007-260618 [bad5d6b0dd27]'
+      - '🇳🇱NL_4|361KB/s|C002-260622 [bd938769ebfd]'
+      - '🇳🇱NL_19|315KB/s|B007-260618 [c6373ce9393c]'
+      - '🇳🇱NL_22|134KB/s|M003-260806 [c6f86747176d]'
+      - '🇺🇸US_4|171KB/s|M003-260806 [c778053e3664]'
+      - '🇳🇱NL_10|172KB/s|A004-260618 [c9b3b407a3d5]'
+      - '🇳🇱NL_1|807KB/s|B007-260618 [ce79f61b5c4b]'
+      - '🇷🇴RO_3|251KB/s|Z001-260618 [d241efdf9146]'
+      - '🇳🇱NL_15|527KB/s|B004-260618 [d54852aebd1c]'
+      - '🇳🇱NL_21|154KB/s|K001-260618 [e33fb6223bc5]'
+      - '🇮🇹IT_1|298KB/s|A001-260618 [e4809b1905e0]'
+      - '🇺🇸US_9|309KB/s|A004-260618 [e5619ddf3e9b]'
+      - '🇦🇹AT_1|265KB/s|A004-260618 [e5d232a376a3]'
+      - '🇳🇱NL_17|238KB/s|B007-260618 [e7e321c9559a]'
+      - '🇱🇹LT_1|320KB/s|A004-260618 [e834c087b435]'
+      - '🇳🇱NL_8|171KB/s|A003-260618 [eb105df8a38d]'
+      - '🇸🇪SE_1|210KB/s|M003-260806 [ed43c082a1d4]'
+      - '🇺🇸US_2|235KB/s|M003-260806 [f6d8f9688b2e]'
 rules:
   - 'DOMAIN-SUFFIX,acl4.ssr,🎯 全球直连'
   - 'DOMAIN-SUFFIX,ip6-localhost,🎯 全球直连'
