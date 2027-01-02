@@ -1,19 +1,19 @@
 # 爬虫自动抓取免费的clash/v2ray节点订阅，每天自动更新。
 
-🕙更新时间：2027年01月01日 09:41:02
+🕙更新时间：2027年01月02日 13:53:01
 
 ## 免费节点订阅链接
 
 v2ray订阅链接：
 
 ```
-https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/v2ray-20270101.txt
+https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/v2ray-20270102.txt
 ```
 
 clash订阅链接：
 
 ```
-https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/clash-20270101.yaml
+https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/clash-20270102.yaml
 ```
 ## 抓取来源
 
